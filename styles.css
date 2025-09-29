@@ -1,0 +1,29 @@
+.container {
+    background-color: green;
+    color: white; 
+    padding: 20px;
+}
+
+
+.cabecalho {
+    background-color: #FFD700;
+    text-align: center;
+    padding: 10px;
+}
+
+.titulo-principal {
+    color: #1E90FF;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+
+.subtitulo {
+    color: #FF4500;
+}
+
+.conteudo {
+    background-color: #F0E68C;
+    color: #4B0082;
+    padding: 15px;
+}
